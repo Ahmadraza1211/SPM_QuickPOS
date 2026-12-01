@@ -53,7 +53,7 @@ $pageTitle = 'Thank You | QuickPOS';
                 </h1>
 
                 <p class="thank-you-message">
-                    We have received your message. A member of our team will get back to you within one business day.
+                    We have received your message. A member of our team will get back to you within one business&nbsp;day.
                 </p>
 
                 <a href="index.php" class="btn btn-primary btn-lg thank-you-cta">Back to Home</a>

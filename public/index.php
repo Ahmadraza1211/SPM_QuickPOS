@@ -104,10 +104,10 @@ $pricingPlans = [
             <div class="container hero-stack">
                 <div class="hero-content">
                     <h1 id="home-heading" class="hero-title heading-1">
-                        Checkout in seconds.<br> Run your store from one screen.
+                        Checkout in&nbsp;seconds.<br> Run your&nbsp;store<br> from one&nbsp;screen.
                     </h1>
                     <p class="hero-subtitle body-3">
-                        Track counter sales, live stock counts, and customer purchase history in a single view.<br class="hero-sub-break"> Built for independent shops and cafes that want faster lines and clear daily numbers.
+                        Track counter sales, live stock counts, and customer purchase history in a single&nbsp;view.<br class="hero-sub-break"> Built for independent shops and cafes that want faster lines and clear daily&nbsp;numbers.
                     </p>
                     <div class="hero-actions">
                         <a href="#pricing" class="btn btn-primary button-md hero-cta">Get started</a>
@@ -132,7 +132,7 @@ $pricingPlans = [
                             <path d="M160,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                             <path d="M224,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
-                        <span>Tested in a pilot with 214 independent shops and cafes</span>
+                        <span>Tested in a pilot with 214 independent shops and&nbsp;cafes</span>
                     </p>
                 </div>
 
@@ -303,10 +303,10 @@ $pricingPlans = [
                 <div class="section-header">
                     <p class="section-eyebrow">Features</p>
                     <h2 id="features-heading" class="section-heading">
-                        Everything your store needs, in one place
+                        Everything your store needs, in one&nbsp;place
                     </h2>
                     <p class="section-intro">
-                        From real-time stock control to everyday customer loyalty, QuickPOS replaces scattered tools with one reliable workflow.
+                        From real-time stock control to everyday customer loyalty, QuickPOS replaces scattered tools with one reliable&nbsp;workflow.
                     </p>
                 </div>
 
@@ -323,7 +323,7 @@ $pricingPlans = [
                         </div>
                         <h3 class="feature-title">Inventory</h3>
                         <p class="feature-description">
-                            Track stock levels across every shelf and backroom in real time as items sell. Automatic low-stock alerts help you reorder bestsellers before they run out.
+                            Track stock levels across every shelf and backroom in real time as items sell. Automatic low-stock alerts help you reorder bestsellers before they run&nbsp;out.
                         </p>
                     </article>
 
@@ -340,7 +340,7 @@ $pricingPlans = [
                         </div>
                         <h3 class="feature-title">Analytics</h3>
                         <p class="feature-description">
-                            See daily revenue, peak store hours, and top-margin products in clear visual reports. Spot buying trends early so you can schedule staff and promotions with confidence.
+                            See daily revenue, peak store hours, and top-margin products in clear visual reports. Spot buying trends early so you can schedule staff and promotions with&nbsp;confidence.
                         </p>
                     </article>
 
@@ -356,7 +356,7 @@ $pricingPlans = [
                         </div>
                         <h3 class="feature-title">Customers</h3>
                         <p class="feature-description">
-                            Build customer profiles at checkout with purchase history, digital receipts, and store credit. Reward repeat shoppers with simple loyalty points that keep them coming back.
+                            Build customer profiles at checkout with purchase history, digital receipts, and store credit. Reward repeat shoppers with simple loyalty points that keep them coming&nbsp;back.
                         </p>
                     </article>
 
@@ -371,7 +371,7 @@ $pricingPlans = [
                         </div>
                         <h3 class="feature-title">Integration</h3>
                         <p class="feature-description">
-                            Sync sales and tax totals directly with your accounting software, online storefront, and card readers. Connect the tools you already rely on without manual CSV exports.
+                            Sync sales and tax totals directly with your accounting software, online storefront, and card readers. Connect the tools you already rely on without manual CSV&nbsp;exports.
                         </p>
                     </article>
                 </div>
@@ -384,10 +384,10 @@ $pricingPlans = [
                 <div class="section-header">
                     <p class="section-eyebrow">Pricing</p>
                     <h2 id="pricing-heading" class="section-heading">
-                        Simple pricing that grows with your store
+                        Simple pricing that grows with your&nbsp;store
                     </h2>
                     <p class="section-intro">
-                        Start with the essentials and upgrade whenever your team, catalog, or store count expands.
+                        Start with the essentials and upgrade whenever your team, catalog, or store count&nbsp;expands.
                     </p>
                 </div>
 
@@ -411,7 +411,7 @@ $pricingPlans = [
                             </div>
 
                             <p class="pricing-plan-desc">
-                                <?php echo htmlspecialchars($plan['description'], ENT_QUOTES, 'UTF-8'); ?>
+                                <?php echo preg_replace('/ (\S+)$/', '&nbsp;$1', htmlspecialchars($plan['description'], ENT_QUOTES, 'UTF-8')); ?>
                             </p>
 
                             <div class="pricing-price">
@@ -467,10 +467,10 @@ $pricingPlans = [
                 <div class="section-header">
                     <p class="section-eyebrow">Contact</p>
                     <h2 id="contact-heading" class="section-heading">
-                        Talk to our team
+                        Talk to our&nbsp;team
                     </h2>
                     <p class="section-intro">
-                        Send us a message about plans, hardware setup, or multi-store onboarding, and our team will reply within one business day.
+                        Send us a message about plans, hardware setup, or multi-store onboarding, and our team will reply within one business&nbsp;day.
                     </p>
                 </div>
 
@@ -530,9 +530,9 @@ $pricingPlans = [
 
                     <!-- Contact Information Panel -->
                     <aside class="contact-info" aria-label="Contact details">
-                        <h3 class="contact-info-title">Direct contact</h3>
+                        <h3 class="contact-info-title">Direct&nbsp;contact</h3>
                         <p class="contact-info-intro">
-                            Prefer to reach out directly? Our retail specialists are ready to help.
+                            Prefer to reach out directly? Our retail specialists are ready to&nbsp;help.
                         </p>
 
                         <ul class="contact-info-list">
@@ -580,8 +580,8 @@ $pricingPlans = [
                                 </span>
                                 <div class="contact-info-text">
                                     <span class="contact-info-label">Business hours</span>
-                                    <p class="contact-info-value">Mon to Fri, 9:00 AM to 6:00 PM EST</p>
-                                    <p class="contact-info-value">Saturday, 10:00 AM to 2:00 PM EST</p>
+                                    <p class="contact-info-value">Mon to Fri, 9:00 AM to 6:00 PM&nbsp;EST</p>
+                                    <p class="contact-info-value">Saturday, 10:00 AM to 2:00 PM&nbsp;EST</p>
                                 </div>
                             </li>
                         </ul>

@@ -32,7 +32,7 @@
                     <span class="brand-name">QuickPOS</span>
                 </a>
                 <p class="footer-tagline">
-                    Fast checkout, real-time inventory, and customer tools built to keep modern retail moving.
+                    Fast checkout, real-time inventory, and customer tools built to keep modern retail&nbsp;moving.
                 </p>
             </div>
 
@@ -64,7 +64,7 @@
 
             <!-- Social Placeholder Icon Links -->
             <div class="footer-group" aria-labelledby="footer-social-heading">
-                <h2 id="footer-social-heading" class="footer-heading">Follow us</h2>
+                <h2 id="footer-social-heading" class="footer-heading">Follow&nbsp;us</h2>
                 <ul class="footer-social-list">
                     <li>
                         <a href="#" class="footer-social-link" aria-label="Follow QuickPOS on X (placeholder link)">
@@ -101,9 +101,9 @@
         </div>
 
         <div class="footer-bottom">
-            <p class="footer-copy">&copy; 2026 QuickPOS. All rights reserved.</p>
+            <p class="footer-copy">&copy; 2026 QuickPOS. All rights&nbsp;reserved.</p>
             <p class="footer-disclaimer">
-                QuickPOS is a fictional product created for a university project.
+                QuickPOS is a fictional product created for a university&nbsp;project.
             </p>
         </div>
     </div>
