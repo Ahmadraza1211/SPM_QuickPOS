@@ -58,7 +58,7 @@ $pageTitle = 'Thank You | QuickPOS';
         </div>
     </main>
 
-    <!-- Footer will be included here later -->
+    <?php require_once __DIR__ . '/../includes/footer.php'; ?>
 
     <script src="assets/js/main.js" defer></script>
 </body>
