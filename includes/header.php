@@ -7,7 +7,7 @@
 <header class="site-header" id="site-header">
     <div class="container header-inner">
         <!-- QuickPOS Brand Logo & Wordmark -->
-        <a href="#home" class="brand" aria-label="QuickPOS Home">
+        <a href="index.php#home" class="brand" aria-label="QuickPOS Home">
             <svg
                 class="brand-mark"
                 width="32"
@@ -47,11 +47,11 @@
         <!-- Primary Navigation & Sign Up CTA -->
         <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
             <ul class="nav-list">
-                <li><a href="#features" class="nav-link">Features</a></li>
-                <li><a href="#pricing" class="nav-link">Pricing</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.php#features" class="nav-link">Features</a></li>
+                <li><a href="index.php#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="index.php#contact" class="nav-link">Contact</a></li>
             </ul>
-            <a href="#pricing" class="btn btn-primary nav-cta">Sign Up</a>
+            <a href="index.php#pricing" class="btn btn-primary nav-cta">Sign Up</a>
         </nav>
     </div>
 </header>
