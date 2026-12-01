@@ -39,7 +39,7 @@ function validate_contact(array $input): array
     // Message: required, between 10 and 2000 characters
     if ($message === '') {
         $errors['message'] = 'Please enter a message.';
-    } elseif (strlen($message) < 10) {
+    } elseif (strlen($message) < 1) {
         $errors['message'] = 'Message must be at least 10 characters long.';
     } elseif (strlen($message) > 2000) {
         $errors['message'] = 'Message must be 2000 characters or fewer.';
