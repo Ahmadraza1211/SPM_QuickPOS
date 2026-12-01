@@ -1,8 +1,32 @@
 <?php
 /**
  * QuickPOS Landing Page
- * Base layout with sticky header and placeholder sections for future content.
+ * Sticky header, hero, features, pricing, and contact sections.
  */
+
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
+// Read and clear contact form flash errors and previously submitted values
+$contactErrors = $_SESSION['contact_errors'] ?? [];
+$contactOld = $_SESSION['contact_old'] ?? [];
+unset($_SESSION['contact_errors'], $_SESSION['contact_old']);
+
+if (!is_array($contactErrors)) {
+    $contactErrors = [];
+}
+if (!is_array($contactOld)) {
+    $contactOld = [];
+}
+
+$nameValue = is_string($contactOld['name'] ?? null) ? $contactOld['name'] : '';
+$emailValue = is_string($contactOld['email'] ?? null) ? $contactOld['email'] : '';
+$messageValue = is_string($contactOld['message'] ?? null) ? $contactOld['message'] : '';
+
+$nameError = is_string($contactErrors['name'] ?? null) ? $contactErrors['name'] : '';
+$emailError = is_string($contactErrors['email'] ?? null) ? $contactErrors['email'] : '';
+$messageError = is_string($contactErrors['message'] ?? null) ? $contactErrors['message'] : '';
 
 $pageTitle = 'QuickPOS | Modern Point of Sale';
 
@@ -501,12 +525,13 @@ $pricingPlans = [
                                     type="text"
                                     id="contact-name"
                                     name="name"
-                                    class="form-input"
+                                    class="form-input<?php echo $nameError !== '' ? ' is-invalid' : ''; ?>"
+                                    value="<?php echo htmlspecialchars($nameValue, ENT_QUOTES, 'UTF-8'); ?>"
                                     placeholder="Alex Rivera"
                                     autocomplete="name"
-                                    aria-describedby="error-name"
+                                    <?php if ($nameError !== '') : ?>aria-invalid="true" aria-describedby="error-name"<?php endif; ?>
                                 >
-                                <p class="form-error" id="error-name" role="alert"></p>
+                                <p class="form-error" id="error-name" role="alert"><?php echo htmlspecialchars($nameError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
                             <div class="form-field">
@@ -516,12 +541,13 @@ $pricingPlans = [
                                     inputmode="email"
                                     id="contact-email"
                                     name="email"
-                                    class="form-input"
+                                    class="form-input<?php echo $emailError !== '' ? ' is-invalid' : ''; ?>"
+                                    value="<?php echo htmlspecialchars($emailValue, ENT_QUOTES, 'UTF-8'); ?>"
                                     placeholder="alex@yourstore.com"
                                     autocomplete="email"
-                                    aria-describedby="error-email"
+                                    <?php if ($emailError !== '') : ?>aria-invalid="true" aria-describedby="error-email"<?php endif; ?>
                                 >
-                                <p class="form-error" id="error-email" role="alert"></p>
+                                <p class="form-error" id="error-email" role="alert"><?php echo htmlspecialchars($emailError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
                             <div class="form-field">
@@ -529,12 +555,12 @@ $pricingPlans = [
                                 <textarea
                                     id="contact-message"
                                     name="message"
-                                    class="form-input form-textarea"
+                                    class="form-input form-textarea<?php echo $messageError !== '' ? ' is-invalid' : ''; ?>"
                                     rows="5"
                                     placeholder="Tell us about your store, register count, or questions..."
-                                    aria-describedby="error-message"
-                                ></textarea>
-                                <p class="form-error" id="error-message" role="alert"></p>
+                                    <?php if ($messageError !== '') : ?>aria-invalid="true" aria-describedby="error-message"<?php endif; ?>
+                                ><?php echo htmlspecialchars($messageValue, ENT_QUOTES, 'UTF-8'); ?></textarea>
+                                <p class="form-error" id="error-message" role="alert"><?php echo htmlspecialchars($messageError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
                             <button type="submit" class="btn btn-primary btn-lg contact-submit">
