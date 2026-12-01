@@ -90,6 +90,9 @@ $pricingPlans = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -98,90 +101,39 @@ $pricingPlans = [
     <main id="main-content">
         <!-- Hero Section -->
         <section id="home" class="hero" aria-labelledby="home-heading">
-            <div class="container hero-grid">
+            <div class="container hero-stack">
                 <div class="hero-content">
-                    <span class="hero-badge">
-                        <span class="hero-badge-dot" aria-hidden="true"></span>
-                        Built for modern retail
-                    </span>
-                    <h1 id="home-heading" class="hero-title">
-                        Checkout in seconds. Run your whole store from one screen.
+                    <h1 id="home-heading" class="hero-title heading-1">
+                        Checkout in seconds.<br> Run your store from one screen.
                     </h1>
-                    <p class="hero-subtitle">
-                        QuickPOS brings sales, inventory and customer insights together, so your team spends less time on admin and more time with customers.
+                    <p class="hero-subtitle body-3">
+                        Track counter sales, live stock counts, and customer purchase history in a single view.<br class="hero-sub-break"> Built for independent shops and cafes that want faster lines and clear daily numbers.
                     </p>
-                    <ul class="hero-trust-list" aria-label="Key benefits">
-                        <li class="hero-trust-item">
-                            <svg
-                                class="hero-trust-icon"
-                                width="18"
-                                height="18"
-                                viewBox="0 0 20 20"
-                                fill="none"
-                                xmlns="http://www.w3.org/2000/svg"
-                                aria-hidden="true"
-                                focusable="false"
-                            >
-                                <circle cx="10" cy="10" r="9" fill="currentColor" fill-opacity="0.12" />
-                                <path
-                                    d="M6.5 10.2L8.9 12.6L13.8 7.5"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                />
-                            </svg>
-                            <span>No hardware lock-in</span>
-                        </li>
-                        <li class="hero-trust-item">
-                            <svg
-                                class="hero-trust-icon"
-                                width="18"
-                                height="18"
-                                viewBox="0 0 20 20"
-                                fill="none"
-                                xmlns="http://www.w3.org/2000/svg"
-                                aria-hidden="true"
-                                focusable="false"
-                            >
-                                <circle cx="10" cy="10" r="9" fill="currentColor" fill-opacity="0.12" />
-                                <path
-                                    d="M6.5 10.2L8.9 12.6L13.8 7.5"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                />
-                            </svg>
-                            <span>Works on any device</span>
-                        </li>
-                        <li class="hero-trust-item">
-                            <svg
-                                class="hero-trust-icon"
-                                width="18"
-                                height="18"
-                                viewBox="0 0 20 20"
-                                fill="none"
-                                xmlns="http://www.w3.org/2000/svg"
-                                aria-hidden="true"
-                                focusable="false"
-                            >
-                                <circle cx="10" cy="10" r="9" fill="currentColor" fill-opacity="0.12" />
-                                <path
-                                    d="M6.5 10.2L8.9 12.6L13.8 7.5"
-                                    stroke="currentColor"
-                                    stroke-width="1.8"
-                                    stroke-linecap="round"
-                                    stroke-linejoin="round"
-                                />
-                            </svg>
-                            <span>Set up in minutes</span>
-                        </li>
-                    </ul>
                     <div class="hero-actions">
-                        <a href="#pricing" class="btn btn-primary btn-lg">Get Started</a>
-                        <a href="#features" class="btn btn-outline btn-lg">See Features</a>
+                        <a href="#pricing" class="btn btn-primary button-md hero-cta">Get started</a>
                     </div>
+                    <p class="hero-proof caption-2">
+                        <!-- Phosphor Storefront icon -->
+                        <svg
+                            class="hero-proof-icon"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 256 256"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                            focusable="false"
+                        >
+                            <line x1="48" y1="139.59" x2="48" y2="216" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="208" y1="139.59" x2="208" y2="216" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="32" y1="216" x2="224" y2="216" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M54,40H202a8,8,0,0,1,7.69,5.8L224,96H32L46.34,45.8A8,8,0,0,1,54,40Z" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M96,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M160,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M224,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span>Tested in a pilot with 214 independent shops and cafes</span>
+                    </p>
                 </div>
 
                 <!-- Pure HTML & CSS POS Dashboard Mockup -->
@@ -193,43 +145,48 @@ $pricingPlans = [
                     >
                         <div class="pos-topbar" aria-hidden="true">
                             <div class="pos-window-dots">
-                                <span class="pos-dot pos-dot-red"></span>
-                                <span class="pos-dot pos-dot-amber"></span>
-                                <span class="pos-dot pos-dot-green"></span>
+                                <span class="pos-dot pos-dot-one"></span>
+                                <span class="pos-dot pos-dot-two"></span>
+                                <span class="pos-dot pos-dot-three"></span>
                             </div>
-                            <span class="pos-topbar-title">QuickPOS Dashboard</span>
-                            <span class="pos-topbar-status">Live</span>
+                            <span class="pos-topbar-title caption-4">QuickPOS dashboard</span>
+                            <span class="pos-topbar-status caption-3">Live</span>
                         </div>
 
                         <div class="pos-body" aria-hidden="true">
-                            <!-- Narrow Sidebar (hidden below 768px) -->
+                            <!-- Narrow Sidebar (Phosphor icons, hidden below 768px) -->
                             <div class="pos-sidebar">
                                 <div class="pos-sidebar-icon is-active">
-                                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <rect x="2.5" y="2.5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.6" />
-                                        <rect x="11.5" y="2.5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.6" />
-                                        <rect x="2.5" y="11.5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.6" />
-                                        <rect x="11.5" y="11.5" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.6" />
+                                    <!-- Phosphor SquaresFour -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect x="48" y="48" width="64" height="64" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <rect x="144" y="48" width="64" height="64" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <rect x="48" y="144" width="64" height="64" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <rect x="144" y="144" width="64" height="64" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </div>
                                 <div class="pos-sidebar-icon">
-                                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <path d="M4 6.5H16L15 16.5H5L4 6.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                                        <path d="M7.5 6.5V5C7.5 3.6 8.6 2.5 10 2.5C11.4 2.5 12.5 3.6 12.5 5V6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                                    <!-- Phosphor ShoppingBag -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect x="32" y="72" width="192" height="144" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <path d="M88,72V64a40,40,0,0,1,80,0v8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </div>
                                 <div class="pos-sidebar-icon">
-                                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <path d="M10 2.5L17 6.2V13.8L10 17.5L3 13.8V6.2L10 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                                        <path d="M3 6.2L10 10L17 6.2M10 10V17.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                                    <!-- Phosphor Package -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <path d="M224,177.32V78.68a8,8,0,0,0-4.08-7l-88-49.5a8,8,0,0,0-7.84,0l-88,49.5a8,8,0,0,0-4.08,7v98.64a8,8,0,0,0,4.08,7l88,49.5a8,8,0,0,0,7.84,0l88-49.5A8,8,0,0,0,224,177.32Z" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <polyline points="222.89 74.62 128.94 128 33.11 74.62" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <line x1="128.94" y1="128" x2="128.01" y2="234.82" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </div>
                                 <div class="pos-sidebar-icon">
-                                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <path d="M3.5 16.5H16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                                        <rect x="4.5" y="10" width="2.5" height="6.5" rx="0.8" fill="currentColor" />
-                                        <rect x="8.75" y="6.5" width="2.5" height="10" rx="0.8" fill="currentColor" />
-                                        <rect x="13" y="4" width="2.5" height="12.5" rx="0.8" fill="currentColor" />
+                                    <!-- Phosphor ChartBar -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <polyline points="48 208 48 136 96 136" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <line x1="224" y1="208" x2="32" y2="208" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <polyline points="96 208 96 88 152 88" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <polyline points="152 208 152 40 208 40 208 208" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </div>
                             </div>
@@ -239,95 +196,97 @@ $pricingPlans = [
                                 <!-- Stat Cards -->
                                 <div class="pos-stats">
                                     <div class="pos-stat-card">
-                                        <span class="pos-stat-label">Today's Sales</span>
-                                        <span class="pos-stat-value">$4,820</span>
+                                        <span class="pos-stat-label caption-4">Today's sales</span>
+                                        <span class="pos-stat-value heading-5">$4,827.40</span>
                                     </div>
                                     <div class="pos-stat-card">
-                                        <span class="pos-stat-label">Orders</span>
-                                        <span class="pos-stat-value">126</span>
+                                        <span class="pos-stat-label caption-4">Orders</span>
+                                        <span class="pos-stat-value heading-5">129</span>
                                     </div>
                                     <div class="pos-stat-card">
-                                        <span class="pos-stat-label">Avg. Order</span>
-                                        <span class="pos-stat-value">$38</span>
+                                        <span class="pos-stat-label caption-4">Average order</span>
+                                        <span class="pos-stat-value heading-5">$37.42</span>
                                     </div>
                                 </div>
 
-                                <!-- Weekly Bar Chart -->
-                                <div class="pos-panel">
-                                    <div class="pos-panel-header">
-                                        <span class="pos-panel-title">Weekly Sales</span>
-                                        <span class="pos-panel-meta">Mon to Sun</span>
+                                <div class="pos-lower">
+                                    <!-- Weekly Bar Chart -->
+                                    <div class="pos-panel">
+                                        <div class="pos-panel-header">
+                                            <span class="pos-panel-title title-4">Weekly sales</span>
+                                            <span class="pos-panel-meta caption-5">Mon to Sun</span>
+                                        </div>
+                                        <div class="pos-chart">
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 48%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Mon</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 64%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Tue</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 55%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Wed</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 78%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Thu</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar is-peak" style="--bar-height: 94%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Fri</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 86%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Sat</span>
+                                            </div>
+                                            <div class="pos-chart-col">
+                                                <div class="pos-bar-track">
+                                                    <div class="pos-bar" style="--bar-height: 68%;"></div>
+                                                </div>
+                                                <span class="pos-bar-label caption-5">Sun</span>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <div class="pos-chart">
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 48%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Mon</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 64%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Tue</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 55%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Wed</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 78%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Thu</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar is-peak" style="--bar-height: 94%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Fri</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 86%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Sat</span>
-                                        </div>
-                                        <div class="pos-chart-col">
-                                            <div class="pos-bar-track">
-                                                <div class="pos-bar" style="--bar-height: 68%;"></div>
-                                            </div>
-                                            <span class="pos-bar-label">Sun</span>
-                                        </div>
-                                    </div>
-                                </div>
 
-                                <!-- Recent Orders List -->
-                                <div class="pos-panel">
-                                    <div class="pos-panel-header">
-                                        <span class="pos-panel-title">Recent Orders</span>
-                                        <span class="pos-panel-meta">Today</span>
-                                    </div>
-                                    <div class="pos-orders">
-                                        <div class="pos-order-row">
-                                            <span class="pos-order-id">#1048</span>
-                                            <span class="pos-order-summary">2x Latte, Croissant</span>
-                                            <span class="pos-order-price">$18.50</span>
-                                            <span class="pos-pill pos-pill-paid">Paid</span>
+                                    <!-- Recent Orders List -->
+                                    <div class="pos-panel">
+                                        <div class="pos-panel-header">
+                                            <span class="pos-panel-title title-4">Recent orders</span>
+                                            <span class="pos-panel-meta caption-5">Today</span>
                                         </div>
-                                        <div class="pos-order-row">
-                                            <span class="pos-order-id">#1047</span>
-                                            <span class="pos-order-summary">Canvas Tote, Tumbler</span>
-                                            <span class="pos-order-price">$54.00</span>
-                                            <span class="pos-pill pos-pill-paid">Paid</span>
-                                        </div>
-                                        <div class="pos-order-row">
-                                            <span class="pos-order-id">#1046</span>
-                                            <span class="pos-order-summary">Espresso Beans (1kg)</span>
-                                            <span class="pos-order-price">$32.00</span>
-                                            <span class="pos-pill pos-pill-pending">Pending</span>
+                                        <div class="pos-orders">
+                                            <div class="pos-order-row">
+                                                <span class="pos-order-id body-4">#1048</span>
+                                                <span class="pos-order-summary body-6">2 oat lattes, almond croissant</span>
+                                                <span class="pos-order-price body-4">$18.75</span>
+                                                <span class="pos-pill pos-pill-paid caption-3">Paid</span>
+                                            </div>
+                                            <div class="pos-order-row">
+                                                <span class="pos-order-id body-4">#1047</span>
+                                                <span class="pos-order-summary body-6">Canvas tote, insulated tumbler</span>
+                                                <span class="pos-order-price body-4">$54.20</span>
+                                                <span class="pos-pill pos-pill-paid caption-3">Paid</span>
+                                            </div>
+                                            <div class="pos-order-row">
+                                                <span class="pos-order-id body-4">#1046</span>
+                                                <span class="pos-order-summary body-6">House espresso beans 1 kg</span>
+                                                <span class="pos-order-price body-4">$31.90</span>
+                                                <span class="pos-pill pos-pill-pending caption-3">Pending</span>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>

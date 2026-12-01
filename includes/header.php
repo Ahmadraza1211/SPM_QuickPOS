@@ -1,17 +1,19 @@
 <?php
 /**
- * Site-wide sticky navigation header for QuickPOS.
- * Included by public pages; mobile menu behavior is handled in assets/js/main.js.
+ * Site wide floating navigation header and full height mobile menu for QuickPOS.
+ * Links point to index.php anchors so navigation works from both index.php and thank-you.php.
  */
 ?>
+<a href="#main-content" class="skip-link button-sm">Skip to content</a>
+
 <header class="site-header" id="site-header">
-    <div class="container header-inner">
+    <div class="header-bar">
         <!-- QuickPOS Brand Logo & Wordmark -->
-        <a href="index.php#home" class="brand" aria-label="QuickPOS Home">
+        <a href="index.php#home" class="brand title-2" aria-label="QuickPOS Home">
             <svg
                 class="brand-mark"
-                width="32"
-                height="32"
+                width="28"
+                height="28"
                 viewBox="0 0 32 32"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
@@ -30,12 +32,28 @@
             <span class="brand-name">QuickPOS</span>
         </a>
 
-        <!-- Mobile Hamburger Toggle (< 768px) -->
+        <!-- Desktop Primary Navigation (>= 768px) -->
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.php#features" class="nav-link title-4" data-nav-section="features">Features</a>
+                </li>
+                <li>
+                    <a href="index.php#pricing" class="nav-link title-4" data-nav-section="pricing">Pricing</a>
+                </li>
+                <li>
+                    <a href="index.php#contact" class="nav-link title-4" data-nav-section="contact">Contact</a>
+                </li>
+            </ul>
+            <a href="index.php#pricing" class="btn btn-primary btn-sm button-sm nav-cta">Sign up</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle (< 768px) -->
         <button
             type="button"
             class="nav-toggle"
             id="nav-toggle"
-            aria-controls="primary-nav"
+            aria-controls="mobile-menu"
             aria-expanded="false"
             aria-label="Open navigation menu"
         >
@@ -43,15 +61,30 @@
             <span class="nav-toggle-bar" aria-hidden="true"></span>
             <span class="nav-toggle-bar" aria-hidden="true"></span>
         </button>
-
-        <!-- Primary Navigation & Sign Up CTA -->
-        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-            <ul class="nav-list">
-                <li><a href="index.php#features" class="nav-link">Features</a></li>
-                <li><a href="index.php#pricing" class="nav-link">Pricing</a></li>
-                <li><a href="index.php#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <a href="index.php#pricing" class="btn btn-primary nav-cta">Sign Up</a>
-        </nav>
     </div>
 </header>
+
+<!-- Full Height Mobile Navigation Panel (< 768px) -->
+<nav
+    class="mobile-menu"
+    id="mobile-menu"
+    aria-label="Mobile navigation"
+    aria-hidden="true"
+>
+    <div class="mobile-menu-inner">
+        <ul class="mobile-nav-list">
+            <li class="mobile-nav-item" style="--item-index: 0;">
+                <a href="index.php#features" class="mobile-nav-link heading-5" data-nav-section="features">Features</a>
+            </li>
+            <li class="mobile-nav-item" style="--item-index: 1;">
+                <a href="index.php#pricing" class="mobile-nav-link heading-5" data-nav-section="pricing">Pricing</a>
+            </li>
+            <li class="mobile-nav-item" style="--item-index: 2;">
+                <a href="index.php#contact" class="mobile-nav-link heading-5" data-nav-section="contact">Contact</a>
+            </li>
+            <li class="mobile-nav-item" style="--item-index: 3;">
+                <a href="index.php#pricing" class="btn btn-primary button-sm mobile-nav-cta">Sign up</a>
+            </li>
+        </ul>
+    </div>
+</nav>
