@@ -260,10 +260,84 @@ $pageTitle = 'QuickPOS | Modern Point of Sale';
             </div>
         </section>
 
-        <!-- Features Placeholder Section -->
-        <section id="features" class="placeholder-section" aria-labelledby="features-heading">
+        <!-- Features Section -->
+        <section id="features" class="features-section" aria-labelledby="features-heading">
             <div class="container">
-                <h2 id="features-heading" class="section-heading">Features</h2>
+                <div class="section-header">
+                    <p class="section-eyebrow">Features</p>
+                    <h2 id="features-heading" class="section-heading">
+                        Everything your store needs, in one place
+                    </h2>
+                    <p class="section-intro">
+                        From real-time stock control to everyday customer loyalty, QuickPOS replaces scattered tools with one reliable workflow.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature 1: Inventory -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M4 7.5L12 12L20 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M12 12V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M8 5.25L16 9.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Inventory</h3>
+                        <p class="feature-description">
+                            Track stock levels across every shelf and backroom in real time as items sell. Automatic low-stock alerts help you reorder bestsellers before they run out.
+                        </p>
+                    </article>
+
+                    <!-- Feature 2: Analytics -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                <path d="M4 19H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M7 16V12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M12 16V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M17 16V5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M6.5 9.5L11.5 6L16.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Analytics</h3>
+                        <p class="feature-description">
+                            See daily revenue, peak store hours, and top-margin products in clear visual reports. Spot buying trends early so you can schedule staff and promotions with confidence.
+                        </p>
+                    </article>
+
+                    <!-- Feature 3: Customers -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                <circle cx="9" cy="8.5" r="3.25" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M3.5 19C3.5 15.96 5.96 13.5 9 13.5C12.04 13.5 14.5 15.96 14.5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <circle cx="16.75" cy="9.25" r="2.25" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M16.75 13.75C18.96 13.75 20.5 15.4 20.5 17.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Customers</h3>
+                        <p class="feature-description">
+                            Build customer profiles at checkout with purchase history, digital receipts, and store credit. Reward repeat shoppers with simple loyalty points that keep them coming back.
+                        </p>
+                    </article>
+
+                    <!-- Feature 4: Integration -->
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                <path d="M10 13.5L14 9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M14.5 13.5L16.75 11.25C18.13 9.87 18.13 7.63 16.75 6.25C15.37 4.87 13.13 4.87 11.75 6.25L9.5 8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M9.5 10.5L7.25 12.75C5.87 14.13 5.87 16.37 7.25 17.75C8.63 19.13 10.87 19.13 12.25 17.75L14.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Integration</h3>
+                        <p class="feature-description">
+                            Sync sales and tax totals directly with your accounting software, online storefront, and card readers. Connect the tools you already rely on without manual CSV exports.
+                        </p>
+                    </article>
+                </div>
             </div>
         </section>
 
