@@ -1111,6 +1111,68 @@ button:focus-visible {
     color: var(--color-text);
 }
 
+/* ==========================================================================
+   Thank You Confirmation Page
+   ========================================================================== */
+
+.thank-you-section {
+    min-height: calc(100vh - var(--header-height));
+    display: flex;
+    align-items: center;
+    padding-block: var(--space-12);
+    background:
+        radial-gradient(circle at 82% 20%, rgba(79, 70, 229, 0.12), transparent 44%),
+        radial-gradient(circle at 18% 82%, rgba(99, 102, 241, 0.08), transparent 44%),
+        linear-gradient(180deg, var(--color-primary-soft) 0%, var(--color-bg) 55%);
+}
+
+.thank-you-card {
+    width: 100%;
+    max-width: 34rem;
+    margin-inline: auto;
+    padding: var(--space-8) var(--space-6);
+    text-align: center;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.thank-you-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: var(--space-6);
+    border-radius: var(--radius-full);
+    background-color: var(--color-success-bg);
+    color: var(--color-success-text);
+}
+
+.thank-you-title {
+    margin: 0 0 var(--space-4);
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--color-text);
+    overflow-wrap: anywhere;
+}
+
+.thank-you-message {
+    margin: 0 auto var(--space-8);
+    max-width: 28rem;
+    font-size: var(--font-size-base);
+    line-height: 1.65;
+    color: var(--color-text-muted);
+}
+
+.thank-you-cta {
+    width: 100%;
+    min-height: 2.75rem;
+}
+
 /* Shared Section Typography */
 .section-heading {
     margin: 0;
@@ -1129,7 +1191,8 @@ button:focus-visible {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .contact-submit {
+    .contact-submit,
+    .thank-you-cta {
         width: auto;
     }
 }
@@ -1216,6 +1279,10 @@ button:focus-visible {
     .contact-card,
     .contact-info {
         padding: var(--space-8);
+    }
+
+    .thank-you-card {
+        padding: var(--space-12) var(--space-8);
     }
 }
 
