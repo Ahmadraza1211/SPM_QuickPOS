@@ -39,12 +39,12 @@ $pricingPlans = [
         'period'      => '/month',
         'featured'    => false,
         'badge'       => '',
-        'cta'         => 'Get Started',
+        'cta'         => 'Get started',
         'features'    => [
             '1 register with unlimited products',
             'Fast checkout for card and cash payments',
-            'Real-time inventory stock tracking',
-            'Automatic low-stock alerts',
+            'Live inventory stock tracking',
+            'Low stock alerts before items sell out',
             'Digital receipts and daily sales summary',
         ],
     ],
@@ -55,31 +55,31 @@ $pricingPlans = [
         'period'      => '/month',
         'featured'    => true,
         'badge'       => 'Most popular',
-        'cta'         => 'Get Started',
+        'cta'         => 'Get started',
         'features'    => [
             'Everything in Basic, up to 3 registers',
             'Sales analytics and margin reports',
             'Peak hour and staff performance tracking',
             'Customer profiles and purchase history',
-            'Built-in loyalty points and store credit',
+            'Loyalty points and store credit included',
             'Email and live chat support',
         ],
     ],
     [
         'name'        => 'Enterprise',
-        'description' => 'Full control for multi-store teams with custom integrations.',
+        'description' => 'Full control for multiple stores with custom integrations.',
         'price'       => 'Custom',
         'period'      => '',
         'featured'    => false,
         'badge'       => '',
-        'cta'         => 'Contact Sales',
+        'cta'         => 'Contact sales',
         'features'    => [
             'Unlimited registers and store locations',
-            'Centralized multi-store stock transfers',
+            'Central stock transfers across multiple stores',
             'Accounting, ERP, and storefront integrations',
             'Custom roles, permissions, and audit logs',
             'Dedicated onboarding and data migration',
-            '24/7 priority phone and account support',
+            'Priority phone and account support every day',
         ],
     ],
 ];
@@ -381,11 +381,11 @@ $pricingPlans = [
         <section id="pricing" class="pricing-section" aria-labelledby="pricing-heading">
             <div class="container">
                 <div class="section-header">
-                    <p class="section-eyebrow">Pricing</p>
-                    <h2 id="pricing-heading" class="section-heading">
+                    <p class="section-eyebrow pricing-eyebrow caption-1">Pricing</p>
+                    <h2 id="pricing-heading" class="section-heading heading-2">
                         Simple pricing that grows with your&nbsp;store
                     </h2>
-                    <p class="section-intro">
+                    <p class="section-intro body-3">
                         Start with the essentials and upgrade whenever your team, catalog, or store count&nbsp;expands.
                     </p>
                 </div>
@@ -395,30 +395,30 @@ $pricingPlans = [
                         <?php
                         $isFeatured = !empty($plan['featured']);
                         $cardClass = $isFeatured ? 'pricing-card pricing-card-featured' : 'pricing-card';
-                        $ctaClass = $isFeatured ? 'btn btn-primary btn-lg pricing-cta' : 'btn btn-outline btn-lg pricing-cta';
+                        $ctaClass = $isFeatured ? 'btn btn-primary button-md pricing-cta' : 'btn btn-outline button-md pricing-cta';
                         ?>
                         <article class="<?php echo $cardClass; ?>">
                             <div class="pricing-card-top">
-                                <h3 class="pricing-plan-name">
+                                <h3 class="pricing-plan-name title-1">
                                     <?php echo htmlspecialchars($plan['name'], ENT_QUOTES, 'UTF-8'); ?>
                                 </h3>
                                 <?php if (!empty($plan['badge'])) : ?>
-                                    <span class="pricing-badge">
+                                    <span class="pricing-badge caption-3">
                                         <?php echo htmlspecialchars($plan['badge'], ENT_QUOTES, 'UTF-8'); ?>
                                     </span>
                                 <?php endif; ?>
                             </div>
 
-                            <p class="pricing-plan-desc">
+                            <p class="pricing-plan-desc body-6">
                                 <?php echo preg_replace('/ (\S+)$/', '&nbsp;$1', htmlspecialchars($plan['description'], ENT_QUOTES, 'UTF-8')); ?>
                             </p>
 
                             <div class="pricing-price">
-                                <span class="pricing-amount">
+                                <span class="pricing-amount heading-3">
                                     <?php echo htmlspecialchars($plan['price'], ENT_QUOTES, 'UTF-8'); ?>
                                 </span>
                                 <?php if (!empty($plan['period'])) : ?>
-                                    <span class="pricing-period">
+                                    <span class="pricing-period caption-2">
                                         <?php echo htmlspecialchars($plan['period'], ENT_QUOTES, 'UTF-8'); ?>
                                     </span>
                                 <?php endif; ?>
@@ -426,27 +426,22 @@ $pricingPlans = [
 
                             <ul class="pricing-feature-list">
                                 <?php foreach ($plan['features'] as $feature) : ?>
-                                    <li class="pricing-feature-item">
+                                    <li class="pricing-feature-item body-6">
+                                        <!-- Phosphor CheckCircle icon -->
                                         <svg
                                             class="pricing-check-icon"
                                             width="18"
                                             height="18"
-                                            viewBox="0 0 20 20"
+                                            viewBox="0 0 256 256"
                                             fill="none"
                                             xmlns="http://www.w3.org/2000/svg"
                                             aria-hidden="true"
                                             focusable="false"
                                         >
-                                            <circle cx="10" cy="10" r="9" fill="currentColor" fill-opacity="0.12" />
-                                            <path
-                                                d="M6.5 10.2L8.9 12.6L13.8 7.5"
-                                                stroke="currentColor"
-                                                stroke-width="1.8"
-                                                stroke-linecap="round"
-                                                stroke-linejoin="round"
-                                            />
+                                            <circle cx="128" cy="128" r="96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                            <polyline points="88 136 112 160 168 104" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                         </svg>
-                                        <span><?php echo htmlspecialchars($feature, ENT_QUOTES, 'UTF-8'); ?></span>
+                                        <span><?php echo preg_replace('/ (\S+)$/', '&nbsp;$1', htmlspecialchars($feature, ENT_QUOTES, 'UTF-8')); ?></span>
                                     </li>
                                 <?php endforeach; ?>
                             </ul>
@@ -464,12 +459,12 @@ $pricingPlans = [
         <section id="contact" class="contact-section" aria-labelledby="contact-heading">
             <div class="container">
                 <div class="section-header">
-                    <p class="section-eyebrow">Contact</p>
-                    <h2 id="contact-heading" class="section-heading">
+                    <p class="section-eyebrow contact-eyebrow caption-1">Contact</p>
+                    <h2 id="contact-heading" class="section-heading heading-2">
                         Talk to our&nbsp;team
                     </h2>
-                    <p class="section-intro">
-                        Send us a message about plans, hardware setup, or multi-store onboarding, and our team will reply within one business&nbsp;day.
+                    <p class="section-intro body-3">
+                        Send us a message about plans, hardware setup, or onboarding multiple stores, and our team will reply within one business&nbsp;day.
                     </p>
                 </div>
 
@@ -478,73 +473,74 @@ $pricingPlans = [
                     <div class="contact-card">
                         <form class="contact-form" method="POST" action="contact.php" novalidate>
                             <div class="form-field">
-                                <label for="contact-name" class="form-label">Name</label>
+                                <label for="contact-name" class="form-label title-4">Name</label>
                                 <input
                                     type="text"
                                     id="contact-name"
                                     name="name"
-                                    class="form-input<?php echo $nameError !== '' ? ' is-invalid' : ''; ?>"
+                                    class="form-input body-3<?php echo $nameError !== '' ? ' is-invalid' : ''; ?>"
                                     value="<?php echo htmlspecialchars($nameValue, ENT_QUOTES, 'UTF-8'); ?>"
                                     placeholder="Alex Rivera"
                                     autocomplete="name"
                                     <?php if ($nameError !== '') : ?>aria-invalid="true" aria-describedby="error-name"<?php endif; ?>
                                 >
-                                <p class="form-error" id="error-name" role="alert"><?php echo htmlspecialchars($nameError, ENT_QUOTES, 'UTF-8'); ?></p>
+                                <p class="form-error caption-1" id="error-name" role="alert"><?php echo htmlspecialchars($nameError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
                             <div class="form-field">
-                                <label for="contact-email" class="form-label">Email</label>
+                                <label for="contact-email" class="form-label title-4">Email</label>
                                 <input
                                     type="text"
                                     inputmode="email"
                                     id="contact-email"
                                     name="email"
-                                    class="form-input<?php echo $emailError !== '' ? ' is-invalid' : ''; ?>"
+                                    class="form-input body-3<?php echo $emailError !== '' ? ' is-invalid' : ''; ?>"
                                     value="<?php echo htmlspecialchars($emailValue, ENT_QUOTES, 'UTF-8'); ?>"
                                     placeholder="alex@yourstore.com"
                                     autocomplete="email"
                                     <?php if ($emailError !== '') : ?>aria-invalid="true" aria-describedby="error-email"<?php endif; ?>
                                 >
-                                <p class="form-error" id="error-email" role="alert"><?php echo htmlspecialchars($emailError, ENT_QUOTES, 'UTF-8'); ?></p>
+                                <p class="form-error caption-1" id="error-email" role="alert"><?php echo htmlspecialchars($emailError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
                             <div class="form-field">
-                                <label for="contact-message" class="form-label">Message</label>
+                                <label for="contact-message" class="form-label title-4">Message</label>
                                 <textarea
                                     id="contact-message"
                                     name="message"
-                                    class="form-input form-textarea<?php echo $messageError !== '' ? ' is-invalid' : ''; ?>"
+                                    class="form-input form-textarea body-3<?php echo $messageError !== '' ? ' is-invalid' : ''; ?>"
                                     rows="5"
-                                    placeholder="Tell us about your store, register count, or questions..."
+                                    placeholder="Tell us about your store, register count, or questions"
                                     <?php if ($messageError !== '') : ?>aria-invalid="true" aria-describedby="error-message"<?php endif; ?>
                                 ><?php echo htmlspecialchars($messageValue, ENT_QUOTES, 'UTF-8'); ?></textarea>
-                                <p class="form-error" id="error-message" role="alert"><?php echo htmlspecialchars($messageError, ENT_QUOTES, 'UTF-8'); ?></p>
+                                <p class="form-error caption-1" id="error-message" role="alert"><?php echo htmlspecialchars($messageError, ENT_QUOTES, 'UTF-8'); ?></p>
                             </div>
 
-                            <button type="submit" class="btn btn-primary btn-lg contact-submit">
-                                Send Message
+                            <button type="submit" class="btn btn-primary button-md contact-submit">
+                                Send message
                             </button>
                         </form>
                     </div>
 
                     <!-- Contact Information Panel -->
-                    <aside class="contact-info" aria-label="Contact details">
-                        <h3 class="contact-info-title">Direct&nbsp;contact</h3>
-                        <p class="contact-info-intro">
+                    <aside class="contact-info" aria-label="Direct contact">
+                        <h3 class="contact-info-title title-1">Direct&nbsp;contact</h3>
+                        <p class="contact-info-intro body-6">
                             Prefer to reach out directly? Our retail specialists are ready to&nbsp;help.
                         </p>
 
                         <ul class="contact-info-list">
                             <li class="contact-info-item">
                                 <span class="contact-info-icon" aria-hidden="true">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
-                                        <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    <!-- Phosphor EnvelopeSimple icon -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect x="32" y="56" width="192" height="144" rx="8" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <polyline points="224 56 128 144 32 56" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </span>
                                 <div class="contact-info-text">
-                                    <span class="contact-info-label">Email</span>
-                                    <a href="mailto:hello@quickpos.example" class="contact-info-link">
+                                    <span class="contact-info-label caption-4">Email</span>
+                                    <a href="mailto:hello@quickpos.example" class="contact-info-link body-5">
                                         hello@quickpos.example
                                     </a>
                                 </div>
@@ -552,35 +548,37 @@ $pricingPlans = [
 
                             <li class="contact-info-item">
                                 <span class="contact-info-icon" aria-hidden="true">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                    <!-- Phosphor Phone icon -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
                                         <path
-                                            d="M6.5 4.5H9.5L11 8.5L9 10C10.1 12.2 11.8 13.9 14 15L15.5 13L19.5 14.5V17.5C19.5 18.6 18.6 19.5 17.5 19.5C10.6 19.1 4.9 13.4 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5Z"
+                                            d="M164.39,145.34a8,8,0,0,1,7.59-.69l47.16,21.13a8,8,0,0,1,4.8,8.3A48.33,48.33,0,0,1,176,216,136,136,0,0,1,40,80,48.33,48.33,0,0,1,81.92,32.06a8,8,0,0,1,8.3,4.8l21.13,47.2a8,8,0,0,1-.66,7.53L89.32,117a7.93,7.93,0,0,0-.54,7.81c8.27,16.93,25.77,34.22,42.75,42.41a7.92,7.92,0,0,0,7.83-.59Z"
                                             stroke="currentColor"
-                                            stroke-width="1.8"
+                                            stroke-width="16"
                                             stroke-linecap="round"
                                             stroke-linejoin="round"
                                         />
                                     </svg>
                                 </span>
                                 <div class="contact-info-text">
-                                    <span class="contact-info-label">Phone</span>
-                                    <a href="tel:+15552348910" class="contact-info-link">
-                                        +1 (555) 234-8910
+                                    <span class="contact-info-label caption-4">Phone</span>
+                                    <a href="tel:+15552348910" class="contact-info-link body-5">
+                                        +1 555 234 8910
                                     </a>
                                 </div>
                             </li>
 
                             <li class="contact-info-item">
                                 <span class="contact-info-icon" aria-hidden="true">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-                                        <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
-                                        <path d="M12 7.5V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    <!-- Phosphor Clock icon -->
+                                    <svg width="20" height="20" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <circle cx="128" cy="128" r="96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                                        <polyline points="128 72 128 128 184 128" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                                     </svg>
                                 </span>
                                 <div class="contact-info-text">
-                                    <span class="contact-info-label">Business hours</span>
-                                    <p class="contact-info-value">Mon to Fri, 9:00 AM to 6:00 PM&nbsp;EST</p>
-                                    <p class="contact-info-value">Saturday, 10:00 AM to 2:00 PM&nbsp;EST</p>
+                                    <span class="contact-info-label caption-4">Business hours</span>
+                                    <p class="contact-info-value body-6">Mon to Fri, 9:00 AM to 6:00 PM&nbsp;EST</p>
+                                    <p class="contact-info-value body-6">Saturday, 10:00 AM to 2:00 PM&nbsp;EST</p>
                                 </div>
                             </li>
                         </ul>

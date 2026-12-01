@@ -1097,13 +1097,19 @@ textarea:focus-visible {
 }
 
 /* ==========================================================================
-   Pricing Section (Dark Tokens Applied, Flat Surfaces Only)
+   Pricing Section (Dark Tokens, Flat Surfaces, Nested Radii)
+   Outer radius 24px - 16px mobile padding = 8px inner buttons
    ========================================================================== */
 
 .pricing-section {
     padding-block: var(--spacing-700);
     scroll-margin-top: var(--nav-offset);
     background-color: var(--bg-base);
+}
+
+.pricing-eyebrow {
+    text-transform: none;
+    letter-spacing: 0;
 }
 
 .pricing-grid {
@@ -1118,10 +1124,10 @@ textarea:focus-visible {
     flex-direction: column;
     height: 100%;
     min-width: 0;
-    padding: var(--spacing-300);
+    padding: var(--spacing-200);
     background-color: var(--bg-elevated);
     border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-2xl);
+    border-radius: var(--radius-3xl);
     transition: transform var(--duration-position) var(--ease-base),
         border-color var(--duration-hover) var(--ease-base);
 }
@@ -1150,9 +1156,6 @@ textarea:focus-visible {
 
 .pricing-plan-name {
     margin: var(--spacing-0);
-    font-size: var(--text-xl);
-    line-height: var(--leading-xl);
-    font-weight: 600;
     color: var(--text-primary);
 }
 
@@ -1160,9 +1163,6 @@ textarea:focus-visible {
     display: inline-flex;
     align-items: center;
     padding: var(--spacing-50) var(--spacing-100);
-    font-size: var(--text-xs);
-    line-height: var(--leading-xs);
-    font-weight: 600;
     color: var(--text-primary);
     background-color: var(--color-primary);
     border-radius: var(--radius-full);
@@ -1170,9 +1170,6 @@ textarea:focus-visible {
 
 .pricing-plan-desc {
     margin: var(--spacing-0) var(--spacing-0) var(--spacing-300);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-secondary);
 }
 
@@ -1184,17 +1181,10 @@ textarea:focus-visible {
 }
 
 .pricing-amount {
-    font-size: var(--text-4xl);
-    line-height: var(--leading-4xl);
-    font-weight: 600;
-    letter-spacing: -0.025em;
     color: var(--text-primary);
 }
 
 .pricing-period {
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-muted);
 }
 
@@ -1210,9 +1200,6 @@ textarea:focus-visible {
     display: flex;
     align-items: flex-start;
     gap: var(--spacing-100);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-secondary);
 }
 
@@ -1228,13 +1215,19 @@ textarea:focus-visible {
 }
 
 /* ==========================================================================
-   Contact Section (Dark Tokens Applied)
+   Contact Section (Dark Tokens, Flat Surfaces, Nested Radii)
+   Outer radius 24px - 16px mobile padding = 8px inner inputs and icons
    ========================================================================== */
 
 .contact-section {
     padding-block: var(--spacing-700);
     scroll-margin-top: var(--nav-offset);
     background-color: var(--bg-elevated);
+}
+
+.contact-eyebrow {
+    text-transform: none;
+    letter-spacing: 0;
 }
 
 .contact-grid {
@@ -1247,10 +1240,10 @@ textarea:focus-visible {
 .contact-card,
 .contact-info {
     min-width: 0;
-    padding: var(--spacing-300);
+    padding: var(--spacing-200);
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-2xl);
+    border-radius: var(--radius-3xl);
 }
 
 .contact-form {
@@ -1267,9 +1260,6 @@ textarea:focus-visible {
 
 .form-label {
     margin-bottom: var(--spacing-75);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 500;
     color: var(--text-primary);
 }
 
@@ -1278,9 +1268,6 @@ textarea:focus-visible {
     min-height: 44px;
     padding: var(--spacing-75) var(--spacing-100);
     font-family: var(--font-sans);
-    font-size: var(--text-base);
-    line-height: var(--leading-base);
-    font-weight: 400;
     color: var(--text-primary);
     background-color: var(--bg-elevated);
     border: 1px solid var(--border-strong);
@@ -1295,6 +1282,12 @@ textarea:focus-visible {
 
 .form-input:hover {
     border-color: var(--text-muted);
+    background-color: var(--bg-surface-hover);
+}
+
+.form-input:active {
+    border-color: var(--focus-ring);
+    background-color: var(--bg-surface-hover);
 }
 
 .form-input:focus,
@@ -1302,16 +1295,19 @@ textarea:focus-visible {
     outline: 2px solid var(--focus-ring);
     outline-offset: 2px;
     border-color: var(--focus-ring);
+    background-color: var(--bg-elevated);
 }
 
 .form-input.is-invalid,
 .form-input[aria-invalid="true"] {
-    border-color: var(--color-error);
+    border: 1px solid var(--color-error);
     background-color: var(--color-error-bg);
 }
 
 .form-input.is-invalid:hover,
-.form-input[aria-invalid="true"]:hover {
+.form-input[aria-invalid="true"]:hover,
+.form-input.is-invalid:active,
+.form-input[aria-invalid="true"]:active {
     border-color: var(--color-error);
 }
 
@@ -1330,9 +1326,6 @@ textarea:focus-visible {
 
 .form-error {
     margin: var(--spacing-75) var(--spacing-0) var(--spacing-0);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 500;
     color: var(--color-error);
 }
 
@@ -1347,17 +1340,11 @@ textarea:focus-visible {
 
 .contact-info-title {
     margin: var(--spacing-0) var(--spacing-0) var(--spacing-75);
-    font-size: var(--text-xl);
-    line-height: var(--leading-xl);
-    font-weight: 600;
     color: var(--text-primary);
 }
 
 .contact-info-intro {
     margin: var(--spacing-0) var(--spacing-0) var(--spacing-300);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-secondary);
 }
 
@@ -1395,37 +1382,36 @@ textarea:focus-visible {
 }
 
 .contact-info-label {
-    font-size: var(--text-xs);
-    line-height: var(--leading-xs);
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
     color: var(--text-muted);
 }
 
 .contact-info-link {
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--text-primary);
+    border-radius: var(--radius-default);
     overflow-wrap: anywhere;
-    transition: color var(--duration-hover) var(--ease-base);
+    transition: color var(--duration-hover) var(--ease-base),
+        transform var(--duration-hover) var(--ease-base);
 }
 
 .contact-info-link:hover {
     color: var(--focus-ring);
 }
 
+.contact-info-link:active {
+    transform: scale(0.98);
+}
+
 .contact-info-value {
     margin: var(--spacing-0);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-secondary);
 }
 
 /* ==========================================================================
-   Thank You Confirmation Page (Flat Dark Surface)
+   Thank You Confirmation Page (Flat Dark Surface, Nested Radii)
+   Outer radius 24px - 16px mobile padding = 8px button radius
    ========================================================================== */
 
 .thank-you-section {
@@ -1441,11 +1427,11 @@ textarea:focus-visible {
     width: 100%;
     max-width: 544px;
     margin-inline: auto;
-    padding: var(--spacing-400) var(--spacing-300);
+    padding: var(--spacing-200);
     text-align: center;
     background-color: var(--bg-elevated);
     border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-2xl);
+    border-radius: var(--radius-3xl);
 }
 
 .thank-you-icon {
@@ -1463,10 +1449,6 @@ textarea:focus-visible {
 
 .thank-you-title {
     margin: var(--spacing-0) var(--spacing-0) var(--spacing-200);
-    font-size: var(--text-3xl);
-    line-height: var(--leading-3xl);
-    font-weight: 600;
-    letter-spacing: -0.025em;
     color: var(--text-primary);
     overflow-wrap: anywhere;
 }
@@ -1474,9 +1456,6 @@ textarea:focus-visible {
 .thank-you-message {
     margin: var(--spacing-0) auto var(--spacing-400);
     max-width: 448px;
-    font-size: var(--text-base);
-    line-height: var(--leading-base);
-    font-weight: 400;
     color: var(--text-secondary);
 }
 
@@ -1485,7 +1464,7 @@ textarea:focus-visible {
 }
 
 /* ==========================================================================
-   Site Footer (Dark Tokens Applied)
+   Site Footer (Flat Dark Surface, Sentence Case)
    ========================================================================== */
 
 .site-footer {
@@ -1513,9 +1492,6 @@ textarea:focus-visible {
 .footer-tagline {
     margin: var(--spacing-100) var(--spacing-0) var(--spacing-0);
     max-width: 352px;
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 400;
     color: var(--text-muted);
 }
 
@@ -1525,11 +1501,6 @@ textarea:focus-visible {
 
 .footer-heading {
     margin: var(--spacing-0) var(--spacing-0) var(--spacing-100);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
     color: var(--text-primary);
 }
 
@@ -1544,15 +1515,19 @@ textarea:focus-visible {
     align-items: center;
     min-height: 44px;
     padding-block: var(--spacing-75);
-    font-size: var(--text-sm);
-    line-height: var(--leading-sm);
-    font-weight: 500;
     color: var(--text-muted);
-    transition: color var(--duration-hover) var(--ease-base);
+    border-radius: var(--radius-default);
+    overflow-wrap: anywhere;
+    transition: color var(--duration-hover) var(--ease-base),
+        transform var(--duration-hover) var(--ease-base);
 }
 
 .footer-link:hover {
     color: var(--text-primary);
+}
+
+.footer-link:active {
+    transform: scale(0.98);
 }
 
 .footer-social-list {
@@ -1593,9 +1568,6 @@ textarea:focus-visible {
     flex-direction: column;
     gap: var(--spacing-75);
     padding-top: var(--spacing-300);
-    font-size: var(--text-xs);
-    line-height: var(--leading-xs);
-    font-weight: 400;
     color: var(--text-muted);
 }
 
@@ -1738,6 +1710,10 @@ textarea:focus-visible {
         padding: var(--spacing-400);
     }
 
+    .contact-info-link {
+        min-height: 24px;
+    }
+
     .thank-you-card {
         padding: var(--spacing-600) var(--spacing-400);
     }
@@ -1824,6 +1800,8 @@ textarea:focus-visible {
     .btn,
     .feature-card,
     .pricing-card,
+    .contact-info-link,
+    .footer-link,
     .footer-social-link {
         transition: opacity var(--duration-hover) var(--ease-base);
         transition-delay: 0ms;
@@ -1843,6 +1821,8 @@ textarea:focus-visible {
 
     .btn:active,
     .nav-toggle:active,
+    .contact-info-link:active,
+    .footer-link:active,
     .footer-social-link:active,
     .feature-card:hover,
     .pricing-card-featured {
