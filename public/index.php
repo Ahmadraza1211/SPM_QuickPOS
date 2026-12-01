@@ -131,8 +131,7 @@ $pricingPlans = [
                             <path d="M96,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                             <path d="M160,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
                             <path d="M224,96v16a32,32,0,0,1-64,0V96" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                        <span>Tested in a pilot with 214 independent shops and&nbsp;cafes</span>
+                        </svg><span>Tested in a pilot with 214 independent shops and&nbsp;cafes</span>
                     </p>
                 </div>
 
@@ -271,19 +270,19 @@ $pricingPlans = [
                                         <div class="pos-orders">
                                             <div class="pos-order-row">
                                                 <span class="pos-order-id body-4">#1048</span>
-                                                <span class="pos-order-summary body-6">2 oat lattes, almond croissant</span>
+                                                <span class="pos-order-summary body-6">2 lattes</span>
                                                 <span class="pos-order-price body-4">$18.75</span>
                                                 <span class="pos-pill pos-pill-paid caption-3">Paid</span>
                                             </div>
                                             <div class="pos-order-row">
                                                 <span class="pos-order-id body-4">#1047</span>
-                                                <span class="pos-order-summary body-6">Canvas tote, insulated tumbler</span>
+                                                <span class="pos-order-summary body-6">Tote and tumbler</span>
                                                 <span class="pos-order-price body-4">$54.20</span>
                                                 <span class="pos-pill pos-pill-paid caption-3">Paid</span>
                                             </div>
                                             <div class="pos-order-row">
                                                 <span class="pos-order-id body-4">#1046</span>
-                                                <span class="pos-order-summary body-6">House espresso beans 1 kg</span>
+                                                <span class="pos-order-summary body-6">Espresso beans</span>
                                                 <span class="pos-order-price body-4">$31.90</span>
                                                 <span class="pos-pill pos-pill-pending caption-3">Pending</span>
                                             </div>

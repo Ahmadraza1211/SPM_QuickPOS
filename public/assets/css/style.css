@@ -695,18 +695,18 @@ textarea:focus-visible {
 }
 
 .hero-proof {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--spacing-75);
+    display: block;
+    text-align: center;
     margin: var(--spacing-0);
     color: var(--text-muted);
     max-width: 100%;
 }
 
 .hero-proof-icon {
+    display: inline-block;
+    vertical-align: -2px;
+    margin-right: var(--spacing-75);
     color: var(--text-secondary);
-    flex-shrink: 0;
 }
 
 .hero-media {
