@@ -478,10 +478,130 @@ $pricingPlans = [
             </div>
         </section>
 
-        <!-- Contact Placeholder Section -->
-        <section id="contact" class="placeholder-section" aria-labelledby="contact-heading">
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-heading">
             <div class="container">
-                <h2 id="contact-heading" class="section-heading">Contact</h2>
+                <div class="section-header">
+                    <p class="section-eyebrow">Contact</p>
+                    <h2 id="contact-heading" class="section-heading">
+                        Talk to our team
+                    </h2>
+                    <p class="section-intro">
+                        Send us a message about plans, hardware setup, or multi-store onboarding, and our team will reply within one business day.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Form Card -->
+                    <div class="contact-card">
+                        <form class="contact-form" method="POST" action="contact.php" novalidate>
+                            <div class="form-field">
+                                <label for="contact-name" class="form-label">Name</label>
+                                <input
+                                    type="text"
+                                    id="contact-name"
+                                    name="name"
+                                    class="form-input"
+                                    placeholder="Alex Rivera"
+                                    autocomplete="name"
+                                    aria-describedby="error-name"
+                                >
+                                <p class="form-error" id="error-name" role="alert"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-email" class="form-label">Email</label>
+                                <input
+                                    type="text"
+                                    inputmode="email"
+                                    id="contact-email"
+                                    name="email"
+                                    class="form-input"
+                                    placeholder="alex@yourstore.com"
+                                    autocomplete="email"
+                                    aria-describedby="error-email"
+                                >
+                                <p class="form-error" id="error-email" role="alert"></p>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="contact-message" class="form-label">Message</label>
+                                <textarea
+                                    id="contact-message"
+                                    name="message"
+                                    class="form-input form-textarea"
+                                    rows="5"
+                                    placeholder="Tell us about your store, register count, or questions..."
+                                    aria-describedby="error-message"
+                                ></textarea>
+                                <p class="form-error" id="error-message" role="alert"></p>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg contact-submit">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information Panel -->
+                    <aside class="contact-info" aria-label="Contact details">
+                        <h3 class="contact-info-title">Direct contact</h3>
+                        <p class="contact-info-intro">
+                            Prefer to reach out directly? Our retail specialists are ready to help.
+                        </p>
+
+                        <ul class="contact-info-list">
+                            <li class="contact-info-item">
+                                <span class="contact-info-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
+                                        <path d="M4 7L12 13L20 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Email</span>
+                                    <a href="mailto:hello@quickpos.example" class="contact-info-link">
+                                        hello@quickpos.example
+                                    </a>
+                                </div>
+                            </li>
+
+                            <li class="contact-info-item">
+                                <span class="contact-info-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <path
+                                            d="M6.5 4.5H9.5L11 8.5L9 10C10.1 12.2 11.8 13.9 14 15L15.5 13L19.5 14.5V17.5C19.5 18.6 18.6 19.5 17.5 19.5C10.6 19.1 4.9 13.4 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5Z"
+                                            stroke="currentColor"
+                                            stroke-width="1.8"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </span>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Phone</span>
+                                    <a href="tel:+15552348910" class="contact-info-link">
+                                        +1 (555) 234-8910
+                                    </a>
+                                </div>
+                            </li>
+
+                            <li class="contact-info-item">
+                                <span class="contact-info-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+                                        <path d="M12 7.5V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </span>
+                                <div class="contact-info-text">
+                                    <span class="contact-info-label">Business hours</span>
+                                    <p class="contact-info-value">Mon to Fri, 9:00 AM to 6:00 PM EST</p>
+                                    <p class="contact-info-value">Saturday, 10:00 AM to 2:00 PM EST</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </aside>
+                </div>
             </div>
         </section>
     </main>
