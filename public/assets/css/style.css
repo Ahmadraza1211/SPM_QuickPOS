@@ -19,6 +19,12 @@
     --color-warning-text: #92400e;
     --color-error: #dc2626;
     --color-error-bg: #fef2f2;
+    --color-footer-bg: #0f172a;
+    --color-footer-surface: #1e293b;
+    --color-footer-border: #334155;
+    --color-footer-text: #f8fafc;
+    --color-footer-muted: #cbd5e1;
+    --color-footer-focus: #818cf8;
 
     /* Typography */
     --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
@@ -1116,10 +1122,10 @@ button:focus-visible {
    ========================================================================== */
 
 .thank-you-section {
-    min-height: calc(100vh - var(--header-height));
+    min-height: 68vh;
     display: flex;
     align-items: center;
-    padding-block: var(--space-12);
+    padding-block: var(--space-16);
     background:
         radial-gradient(circle at 82% 20%, rgba(79, 70, 229, 0.12), transparent 44%),
         radial-gradient(circle at 18% 82%, rgba(99, 102, 241, 0.08), transparent 44%),
@@ -1171,6 +1177,127 @@ button:focus-visible {
 .thank-you-cta {
     width: 100%;
     min-height: 2.75rem;
+}
+
+/* ==========================================================================
+   Site Footer
+   ========================================================================== */
+
+.site-footer {
+    background-color: var(--color-footer-bg);
+    color: var(--color-footer-text);
+    padding-block: var(--space-16) var(--space-8);
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid var(--color-footer-focus);
+    outline-offset: 2px;
+    border-radius: var(--radius-md);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+    padding-bottom: var(--space-12);
+}
+
+.footer-brand {
+    min-width: 0;
+}
+
+.footer-brand-link {
+    min-height: 2.75rem;
+    color: var(--color-footer-text);
+}
+
+.footer-brand-link .brand-mark {
+    color: #6366f1;
+}
+
+.footer-tagline {
+    margin: var(--space-3) 0 0;
+    max-width: 22rem;
+    font-size: var(--font-size-sm);
+    line-height: 1.65;
+    color: var(--color-footer-muted);
+}
+
+.footer-group {
+    min-width: 0;
+}
+
+.footer-heading {
+    margin: 0 0 var(--space-3);
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-footer-text);
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.footer-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-block: var(--space-2);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-footer-muted);
+    transition: color var(--transition-fast);
+}
+
+.footer-link:hover {
+    color: var(--color-footer-text);
+}
+
+.footer-social-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: var(--radius-md);
+    background-color: var(--color-footer-surface);
+    border: 1px solid var(--color-footer-border);
+    color: var(--color-footer-muted);
+    transition: color var(--transition-fast), background-color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+.footer-social-link:hover {
+    color: var(--color-footer-text);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-footer-border);
+    font-size: var(--font-size-xs);
+    line-height: 1.5;
+    color: var(--color-footer-muted);
+}
+
+.footer-copy,
+.footer-disclaimer {
+    margin: 0;
 }
 
 /* Shared Section Typography */
@@ -1284,6 +1411,23 @@ button:focus-visible {
     .thank-you-card {
         padding: var(--space-12) var(--space-8);
     }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+    }
+
+    .footer-link {
+        min-height: 2.25rem;
+        padding-block: 0.25rem;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-4);
+    }
 }
 
 /* Desktop Breakpoint (>= 1024px) */
@@ -1328,6 +1472,11 @@ button:focus-visible {
         grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
         gap: var(--space-8);
     }
+
+    .footer-grid {
+        grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+        gap: var(--space-8);
+    }
 }
 
 /* Respect user preference for reduced motion */
@@ -1343,7 +1492,9 @@ button:focus-visible {
     .feature-card,
     .pricing-card,
     .form-input,
-    .contact-info-link {
+    .contact-info-link,
+    .footer-link,
+    .footer-social-link {
         transition: none;
     }
 
