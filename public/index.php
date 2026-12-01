@@ -5,6 +5,60 @@
  */
 
 $pageTitle = 'QuickPOS | Modern Point of Sale';
+
+// Pricing plan definitions rendered in the #pricing section
+$pricingPlans = [
+    [
+        'name'        => 'Basic',
+        'description' => 'Essential checkout and stock tracking for a single register.',
+        'price'       => '$19',
+        'period'      => '/month',
+        'featured'    => false,
+        'badge'       => '',
+        'cta'         => 'Get Started',
+        'features'    => [
+            '1 register with unlimited products',
+            'Fast checkout for card and cash payments',
+            'Real-time inventory stock tracking',
+            'Automatic low-stock alerts',
+            'Digital receipts and daily sales summary',
+        ],
+    ],
+    [
+        'name'        => 'Pro',
+        'description' => 'Built for growing stores that need deeper analytics and repeat buyers.',
+        'price'       => '$49',
+        'period'      => '/month',
+        'featured'    => true,
+        'badge'       => 'Most popular',
+        'cta'         => 'Get Started',
+        'features'    => [
+            'Everything in Basic, up to 3 registers',
+            'Sales analytics and margin reports',
+            'Peak hour and staff performance tracking',
+            'Customer profiles and purchase history',
+            'Built-in loyalty points and store credit',
+            'Email and live chat support',
+        ],
+    ],
+    [
+        'name'        => 'Enterprise',
+        'description' => 'Full control for multi-store teams with custom integrations.',
+        'price'       => 'Custom',
+        'period'      => '',
+        'featured'    => false,
+        'badge'       => '',
+        'cta'         => 'Contact Sales',
+        'features'    => [
+            'Unlimited registers and store locations',
+            'Centralized multi-store stock transfers',
+            'Accounting, ERP, and storefront integrations',
+            'Custom roles, permissions, and audit logs',
+            'Dedicated onboarding and data migration',
+            '24/7 priority phone and account support',
+        ],
+    ],
+];
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -341,10 +395,86 @@ $pageTitle = 'QuickPOS | Modern Point of Sale';
             </div>
         </section>
 
-        <!-- Pricing Placeholder Section -->
-        <section id="pricing" class="placeholder-section" aria-labelledby="pricing-heading">
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-section" aria-labelledby="pricing-heading">
             <div class="container">
-                <h2 id="pricing-heading" class="section-heading">Pricing</h2>
+                <div class="section-header">
+                    <p class="section-eyebrow">Pricing</p>
+                    <h2 id="pricing-heading" class="section-heading">
+                        Simple pricing that grows with your store
+                    </h2>
+                    <p class="section-intro">
+                        Start with the essentials and upgrade whenever your team, catalog, or store count expands.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+                    <?php foreach ($pricingPlans as $plan) : ?>
+                        <?php
+                        $isFeatured = !empty($plan['featured']);
+                        $cardClass = $isFeatured ? 'pricing-card pricing-card-featured' : 'pricing-card';
+                        $ctaClass = $isFeatured ? 'btn btn-primary btn-lg pricing-cta' : 'btn btn-outline btn-lg pricing-cta';
+                        ?>
+                        <article class="<?php echo $cardClass; ?>">
+                            <div class="pricing-card-top">
+                                <h3 class="pricing-plan-name">
+                                    <?php echo htmlspecialchars($plan['name'], ENT_QUOTES, 'UTF-8'); ?>
+                                </h3>
+                                <?php if (!empty($plan['badge'])) : ?>
+                                    <span class="pricing-badge">
+                                        <?php echo htmlspecialchars($plan['badge'], ENT_QUOTES, 'UTF-8'); ?>
+                                    </span>
+                                <?php endif; ?>
+                            </div>
+
+                            <p class="pricing-plan-desc">
+                                <?php echo htmlspecialchars($plan['description'], ENT_QUOTES, 'UTF-8'); ?>
+                            </p>
+
+                            <div class="pricing-price">
+                                <span class="pricing-amount">
+                                    <?php echo htmlspecialchars($plan['price'], ENT_QUOTES, 'UTF-8'); ?>
+                                </span>
+                                <?php if (!empty($plan['period'])) : ?>
+                                    <span class="pricing-period">
+                                        <?php echo htmlspecialchars($plan['period'], ENT_QUOTES, 'UTF-8'); ?>
+                                    </span>
+                                <?php endif; ?>
+                            </div>
+
+                            <ul class="pricing-feature-list">
+                                <?php foreach ($plan['features'] as $feature) : ?>
+                                    <li class="pricing-feature-item">
+                                        <svg
+                                            class="pricing-check-icon"
+                                            width="18"
+                                            height="18"
+                                            viewBox="0 0 20 20"
+                                            fill="none"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            aria-hidden="true"
+                                            focusable="false"
+                                        >
+                                            <circle cx="10" cy="10" r="9" fill="currentColor" fill-opacity="0.12" />
+                                            <path
+                                                d="M6.5 10.2L8.9 12.6L13.8 7.5"
+                                                stroke="currentColor"
+                                                stroke-width="1.8"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                        <span><?php echo htmlspecialchars($feature, ENT_QUOTES, 'UTF-8'); ?></span>
+                                    </li>
+                                <?php endforeach; ?>
+                            </ul>
+
+                            <a href="#contact" class="<?php echo $ctaClass; ?>">
+                                <?php echo htmlspecialchars($plan['cta'], ENT_QUOTES, 'UTF-8'); ?>
+                            </a>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
             </div>
         </section>
 
