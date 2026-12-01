@@ -1,2 +1,2 @@
 # SPM_QuickPOS
-this is the Quic8 of QuicPos
+Quick 8 Contain different Feature of QuickPOS
