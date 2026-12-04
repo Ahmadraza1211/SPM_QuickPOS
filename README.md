@@ -2,7 +2,8 @@
 Quick 8 Contain different Feature of QuickPOS.
 # QuickPOS Landing Page
 
-Jira project:https://ahmadraza2607.atlassian.net/jira/software/projects/QUIC/boards/69/backlog?atlOrigin=eyJpIjoiNzQ0NmM4N2FmZDc4NDE0Y2JiYjJmNWFjN2RkNzg3ZGMiLCJwIjoiaiJ9
+Jira project:
+https://ahmadraza2607.atlassian.net/jira/software/projects/QUIC/boards/69/backlog?atlOrigin=eyJpIjoiNzQ0NmM4N2FmZDc4NDE0Y2JiYjJmNWFjN2RkNzg3ZGMiLCJwIjoiaiJ9
 
 ## Project Purpose
 
